@@ -63,7 +63,7 @@ status != 0的时候
 ```
 ---
 # 上传产品
-http://www.cordycepshub.com/manage/product/save.do 
+http://www.cordycepshub.com/manage/product/save.do  
 **/manage/product/save.do**  
 > request:POST
 ```html
