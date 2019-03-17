@@ -53,7 +53,7 @@ success
     "status": 0,
     "data":{
         "uri": "56266fa9-f8e6-4ae6-8a37-bc6a5a303053.png",
-        "url": "ftp://120.79.22.44/56266fa9-f8e6-4ae6-8a37-bc6a5a303053.png"
+        "url": "http://img.cordycepshub.com/56266fa9-f8e6-4ae6-8a37-bc6a5a303053.png"
     }
 }
 ```
