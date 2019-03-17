@@ -52,8 +52,8 @@ success
 {
     "status": 0,
     "data":{
-        "uri": "56266fa9-f8e6-4ae6-8a37-bc6a5a303053.png",
-        "url": "http://img.cordycepshub.com/56266fa9-f8e6-4ae6-8a37-bc6a5a303053.png"
+        "uri": "07e3a80a-4472-42c8-812e-8d0c5a0bc68d.png",
+        "url": "http://img.cordycepshub.com/07e3a80a-4472-42c8-812e-8d0c5a0bc68d.jpg"
     }
 }
 ```
