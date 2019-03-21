@@ -103,3 +103,30 @@ fail
 }
 ```
 ---
+# 无权限验证上传图片
+http://www.cordycepshub.com/product/upload.do  
+**/product/upload.do**  
+> request:POST
+```html
+<form name="form2" action="/manage/product/upload.do" method="post"  enctype="multipart/form-data">
+    <input type="file" name="upload_file">
+    <input type="submit" value="upload"/>
+</form>
+```
+> response
+
+success
+```html
+{
+    "status": 0,
+    "data":{
+        "uri": "07e3a80a-4472-42c8-812e-8d0c5a0bc68d.png",
+        "url": "http://img.cordycepshub.com/07e3a80a-4472-42c8-812e-8d0c5a0bc68d.jpg"
+    }
+}
+```
+fail
+```html
+status != 0的时候
+```
+---
